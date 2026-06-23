@@ -32,13 +32,12 @@ chrome.runtime.onMessage.addListener((message) => {
 
 });
 
+// Respond to song request (like in the popup of the extension)
+
 chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
-
-    // Respond to song request (like in the popup of the extension)
-
-    if (msg.type === "GET_STATUS")
+    if (msg.type === "GET_STATUS") {
         sendResponse({ song: lastSong });
-
+    }
 });
 
 // Update already opened youtube tabs
