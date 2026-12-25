@@ -19,11 +19,8 @@ Collects title, author and thumbnail of YouTube videos using Chrome
 > [!NOTE]
 > Please note that specific mentioned menu options may not be accurate since english is not my native language.
 
-1. Download the source code by clicking on `<> Code` & `Download ZIP` and extract its content.
-<br>
-<img width="410" height="532" alt="download" src="https://github.com/user-attachments/assets/012e59c0-9459-4536-8b66-17ab940854e5" />
-<br>
-
+1. Download the source code [here](https://github.com/ItsLeMax/Chrome-YouTube-Fetcher/releases/latest) inside the `Assets` dropdown by clicking on `Source code (zip)` (or else as preferred) and extract its content.\
+<img width="259" height="112" alt="download" src="https://github.com/user-attachments/assets/658a8556-c37d-40b7-aedb-5d1e0f8ec60a" /><br>
 2. Head to the three dotted menu inside chrome and click on `Settings`
 <br>
 <img width="424" height="726" alt="2 0 0-settings" src="https://github.com/user-attachments/assets/fe772cd6-7480-43ec-b76f-238c3129c46c" />
